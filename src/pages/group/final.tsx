@@ -236,13 +236,14 @@ export default function final() {
                                 key: "link",
                                 label: "Goto Link",
                                 onClick: () => {
-                                  member.link &&
+                                  if (member.link) {
                                     // router.replace(
                                     //   member.link as unknown as URL,
                                     // );
                                     window.location.replace(
                                       member.link as unknown as URL,
                                     );
+                                  }
                                 },
                               },
                             ]
