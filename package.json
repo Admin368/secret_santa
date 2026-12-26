@@ -4,6 +4,9 @@
   "private": true,
   "type": "module",
   "packageManager": "pnpm@10.24.0",
+  "engines": {
+    "node": "22.x"
+  },
   "scripts": {
     "build": "next build",
     "db:push": "prisma db push",
@@ -48,7 +51,7 @@
     "@eslint/eslintrc": "^3.3.3",
     "@next/eslint-plugin-next": "15.5.31",
     "@types/eslint": "^8.44.7",
-    "@types/node": "^18.17.0",
+    "@types/node": "^22.0.0",
     "@types/nodemailer": "^6.4.14",
     "@types/react": "^18.2.37",
     "@types/react-copy-to-clipboard": "^5.0.7",
