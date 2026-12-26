@@ -49,7 +49,7 @@ const MyApp: AppType<{ session: Session | null }> = ({
   pageProps: { session, ...pageProps },
 }) => {
   useEffect(() => {
-    env?.NEXT_PUBLIC_POSTHOG_KEY &&
+    if (env?.NEXT_PUBLIC_POSTHOG_KEY) {
       posthog.init(env.NEXT_PUBLIC_POSTHOG_KEY, {
         api_host: env.NEXT_PUBLIC_POSTHOG_HOST,
         ui_host: "https://us.posthog.com",
@@ -57,6 +57,7 @@ const MyApp: AppType<{ session: Session | null }> = ({
         capture_exceptions: true,
         debug: process.env.NODE_ENV === "development",
       });
+    }
   }, []);
 
   return (

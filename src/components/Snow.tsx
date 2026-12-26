@@ -114,7 +114,7 @@ export const Snow = () => {
   const [init, setInit] = useState(false);
 
   useEffect(() => {
-    initParticlesEngine(async (engine: Engine) => {
+    void initParticlesEngine(async (engine: Engine) => {
       await loadSnowPreset(engine);
     }).then(() => {
       setInit(true);
